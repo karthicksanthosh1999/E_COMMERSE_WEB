@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/karth/Downloads/sri-gowri-store%20(1)/app/loading.tsx"],"sourcesContent":["export default function Loading() {\n  return (\n    <div className=\"flex min-h-[60vh] flex-1 items-center justify-center\" role=\"status\" aria-label=\"Loading\">\n      <div className=\"size-10 animate-spin rounded-full border-4 border-brand-gold/30 border-t-brand-burgundy\" />\n    </div>\n  );\n}\n"],"names":["Loading","className","role"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAIC,WAAU;QAAuDC,MAAK;QAAS,cAAW;kBAC7F,cAAA,8OAAC;YAAID,WAAU;;;;;;;;;;;AAGrB"}}]
+}

@@ -40,3 +40,4 @@ customer picks who to send the product link to).
 Login / register, user dashboard, profile, addresses, orders, tracking, invoices, wishlist,
 React Query, axios, zod, the sidebar and the unused grocery / automobiles pages.
 # E_COMMERSE_WEB
+# E_COMMERSE_WEB
